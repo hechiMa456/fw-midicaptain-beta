@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+boot_out.txt
+.DS_Store
+Thumbs.db

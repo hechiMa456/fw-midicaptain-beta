@@ -1,0 +1,426 @@
+{
+  "device": "std10",
+  "usb_drive_name": "MIDICAPTAIN",
+  "global_channel": 0,
+  "led_dim_factor": 0.03,
+  "led_brightness": 1.0,
+  "long_press_threshold_ms": 1500,
+  "midi_thru_usb_to_din": true,
+  "midi_thru_din_to_usb": true,
+  "midi_thru_din_to_din": true,
+  "midi_thru_usb_to_usb": false,
+  "encoder": {
+    "rotate": {
+      "enabled": true,
+      "cc": 22,
+      "label": "OUT",
+      "channel": 0
+    },
+    "push": {
+      "enabled": false,
+      "cc": 14,
+      "label": "PUSH",
+      "channel": 0,
+      "cc_on": 127,
+      "cc_off": 0
+    }
+  },
+  "expression": {
+    "exp1": {
+      "enabled": true,
+      "cc": 20,
+      "channel": 0,
+      "label": "EXP1"
+    },
+    "exp2": {
+      "enabled": false,
+      "cc": 21,
+      "channel": 0,
+      "label": "EXP2"
+    }
+  },
+  "buttons": [
+    {
+      "label": "SS4",
+      "color": "0xff7f00",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 0,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 0,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 10,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 0,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "SS5",
+      "color": "0x00ff00",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 1,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 1,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 11,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 1,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "SS6",
+      "color": "0x0000ff",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 2,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 2,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 12,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 2,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "SS7",
+      "color": "0xff1493",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 3,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 3,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 13,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 3,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "MS",
+      "color": "0xffffff",
+      "ledmode": "momentary",
+      "channel": 0,
+      "oem_led_dim": false,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 4,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 4,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 14,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 4,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "SS1",
+      "color": "0x00ffff",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 5,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 5,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 15,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 5,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "SS2",
+      "color": "0xffff00",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 6,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 6,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 16,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 6,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "SS3",
+      "color": "0xff0000",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 7,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 7,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 17,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 7,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "SS4",
+      "color": "0x8000ff",
+      "ledmode": "select",
+      "oem_led_dim": true,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 8,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 8,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 18,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 8,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "label": "TS",
+      "color": "#8b0000",
+      "ledmode": "tap",
+      "flash_ms": 200,
+      "oem_led_dim": false,
+      "oem_short_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 9,
+          "value": 127
+        }
+      ],
+      "oem_short_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 9,
+          "value": 0
+        }
+      ],
+      "oem_long_down": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 19,
+          "value": 0
+        }
+      ],
+      "oem_long_up": [
+        {
+          "type": "cc",
+          "channel": 0,
+          "cc": 9,
+          "value": 0
+        }
+      ]
+    }
+  ]
+}
